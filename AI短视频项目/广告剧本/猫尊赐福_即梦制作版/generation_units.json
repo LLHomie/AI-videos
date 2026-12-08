@@ -1,0 +1,299 @@
+{
+  "fps": 30,
+  "total_frames": 1800,
+  "generated_units": 28,
+  "edit_only_units": 1,
+  "units": [
+    {
+      "id": "S01",
+      "shot": "S01",
+      "start": 0,
+      "end": 3,
+      "start_frame": 0,
+      "end_frame_exclusive": 90,
+      "action": "S01单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S02",
+      "shot": "S02",
+      "start": 3,
+      "end": 5,
+      "start_frame": 90,
+      "end_frame_exclusive": 150,
+      "action": "S02单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S03",
+      "shot": "S03",
+      "start": 5,
+      "end": 8,
+      "start_frame": 150,
+      "end_frame_exclusive": 240,
+      "action": "S03单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S04",
+      "shot": "S04",
+      "start": 8,
+      "end": 10,
+      "start_frame": 240,
+      "end_frame_exclusive": 300,
+      "action": "S04单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S05",
+      "shot": "S05",
+      "start": 10,
+      "end": 12.5,
+      "start_frame": 300,
+      "end_frame_exclusive": 375,
+      "action": "S05单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S06",
+      "shot": "S06",
+      "start": 12.5,
+      "end": 15,
+      "start_frame": 375,
+      "end_frame_exclusive": 450,
+      "action": "S06单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S07A",
+      "shot": "S07",
+      "start": 15,
+      "end": 15.4,
+      "start_frame": 450,
+      "end_frame_exclusive": 462,
+      "action": "金线反光",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S07B",
+      "shot": "S07",
+      "start": 15.4,
+      "end": 16.2,
+      "start_frame": 462,
+      "end_frame_exclusive": 486,
+      "action": "撕袋",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S07C",
+      "shot": "S07",
+      "start": 16.2,
+      "end": 17,
+      "start_frame": 486,
+      "end_frame_exclusive": 510,
+      "action": "圆眼高光",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S08",
+      "shot": "S08",
+      "start": 17,
+      "end": 20,
+      "start_frame": 510,
+      "end_frame_exclusive": 600,
+      "action": "S08单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S09",
+      "shot": "S09",
+      "start": 20,
+      "end": 23,
+      "start_frame": 600,
+      "end_frame_exclusive": 690,
+      "action": "S09单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S10",
+      "shot": "S10",
+      "start": 23,
+      "end": 24.5,
+      "start_frame": 690,
+      "end_frame_exclusive": 735,
+      "action": "S10单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S11",
+      "shot": "S11",
+      "start": 24.5,
+      "end": 29,
+      "start_frame": 735,
+      "end_frame_exclusive": 870,
+      "action": "S11单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S12",
+      "shot": "S12",
+      "start": 29,
+      "end": 32,
+      "start_frame": 870,
+      "end_frame_exclusive": 960,
+      "action": "S12单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S13",
+      "shot": "S13",
+      "start": 32,
+      "end": 34,
+      "start_frame": 960,
+      "end_frame_exclusive": 1020,
+      "action": "S13单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S14",
+      "shot": "S14",
+      "start": 34,
+      "end": 37,
+      "start_frame": 1020,
+      "end_frame_exclusive": 1110,
+      "action": "S14单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S15",
+      "shot": "S15",
+      "start": 37,
+      "end": 39,
+      "start_frame": 1110,
+      "end_frame_exclusive": 1170,
+      "action": "S15单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S16A",
+      "shot": "S16",
+      "start": 39,
+      "end": 40.2,
+      "start_frame": 1170,
+      "end_frame_exclusive": 1206,
+      "action": "金光包住真人",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S16B",
+      "shot": "S16",
+      "start": 40.2,
+      "end": 42,
+      "start_frame": 1206,
+      "end_frame_exclusive": 1260,
+      "action": "露出印章并移至爪前",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S17A",
+      "shot": "S17",
+      "start": 42,
+      "end": 43.4,
+      "start_frame": 1260,
+      "end_frame_exclusive": 1302,
+      "action": "低侧面第一次盖章",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S17B",
+      "shot": "S17",
+      "start": 43.4,
+      "end": 44.7,
+      "start_frame": 1302,
+      "end_frame_exclusive": 1341,
+      "action": "俯拍第二次盖章",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S17C",
+      "shot": "S17",
+      "start": 44.7,
+      "end": 46,
+      "start_frame": 1341,
+      "end_frame_exclusive": 1380,
+      "action": "正面第三次盖章",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S18A",
+      "shot": "S18",
+      "start": 46,
+      "end": 47.2,
+      "start_frame": 1380,
+      "end_frame_exclusive": 1416,
+      "action": "殿门反打福字飞出",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S18B",
+      "shot": "S18",
+      "start": 47.2,
+      "end": 49,
+      "start_frame": 1416,
+      "end_frame_exclusive": 1470,
+      "action": "人间屋顶落福",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S19",
+      "shot": "S19",
+      "start": 49,
+      "end": 51,
+      "start_frame": 1470,
+      "end_frame_exclusive": 1530,
+      "action": "S19单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S20",
+      "shot": "S20",
+      "start": 51,
+      "end": 54,
+      "start_frame": 1530,
+      "end_frame_exclusive": 1620,
+      "action": "S20单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S21",
+      "shot": "S21",
+      "start": 54,
+      "end": 57.5,
+      "start_frame": 1620,
+      "end_frame_exclusive": 1725,
+      "action": "S21单镜动作",
+      "asset_type": "待制作单镜素材"
+    },
+    {
+      "id": "S22_BLACK",
+      "shot": "S22",
+      "start": 57.5,
+      "end": 57.7,
+      "start_frame": 1725,
+      "end_frame_exclusive": 1731,
+      "action": "后期纯黑6帧",
+      "asset_type": "剪辑生成，不需即梦"
+    },
+    {
+      "id": "S22A",
+      "shot": "S22",
+      "start": 57.7,
+      "end": 60,
+      "start_frame": 1731,
+      "end_frame_exclusive": 1800,
+      "action": "卡通跑入与告别",
+      "asset_type": "待制作单镜素材"
+    }
+  ]
+}
+
