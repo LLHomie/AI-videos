@@ -1,0 +1,38 @@
+[
+  {
+    "part": "P01",
+    "first": "F01_P01首帧_入殿.png",
+    "last": "F02_P01尾_P02首_未开封交易.png",
+    "duration": 10
+  },
+  {
+    "part": "P02",
+    "first": "F02_P01尾_P02首_未开封交易.png",
+    "last": "F03_P02尾_P03首_吞咽后睁眼.png",
+    "duration": 12
+  },
+  {
+    "part": "P03",
+    "first": "F03_P02尾_P03首_吞咽后睁眼.png",
+    "last": "F04_P03尾_P04首_现实踩奶.png",
+    "duration": 10
+  },
+  {
+    "part": "P04",
+    "first": "F04_P03尾_P04首_现实踩奶.png",
+    "last": "F05_P04尾_P05首_印章待盖.png",
+    "duration": 10
+  },
+  {
+    "part": "P05",
+    "first": "F05_P04尾_P05首_印章待盖.png",
+    "last": "F06_P05尾_P06首_扁脸贴镜.png",
+    "duration": 12
+  },
+  {
+    "part": "P06",
+    "first": "F06_P05尾_P06首_扁脸贴镜.png",
+    "last": "F07_P06尾_卡通告别.png",
+    "duration": 10
+  }
+]

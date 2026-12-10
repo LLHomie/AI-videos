@@ -48,7 +48,9 @@
       "duration": 10,
       "fps": 30,
       "start_frame": 0,
-      "end_frame_exclusive": 300
+      "end_frame_exclusive": 300,
+      "first_image": "首尾帧/F01_P01首帧_入殿.png",
+      "last_image": "首尾帧/F02_P01尾_P02首_未开封交易.png"
     },
     {
       "id": "P02",
@@ -95,7 +97,9 @@
       "duration": 12,
       "fps": 30,
       "start_frame": 300,
-      "end_frame_exclusive": 660
+      "end_frame_exclusive": 660,
+      "first_image": "首尾帧/F02_P01尾_P02首_未开封交易.png",
+      "last_image": "首尾帧/F03_P02尾_P03首_吞咽后睁眼.png"
     },
     {
       "id": "P03",
@@ -116,7 +120,9 @@
       "duration": 10,
       "fps": 30,
       "start_frame": 660,
-      "end_frame_exclusive": 960
+      "end_frame_exclusive": 960,
+      "first_image": "首尾帧/F03_P02尾_P03首_吞咽后睁眼.png",
+      "last_image": "首尾帧/F04_P03尾_P04首_现实踩奶.png"
     },
     {
       "id": "P04",
@@ -170,7 +176,9 @@
       "duration": 10,
       "fps": 30,
       "start_frame": 960,
-      "end_frame_exclusive": 1260
+      "end_frame_exclusive": 1260,
+      "first_image": "首尾帧/F04_P03尾_P04首_现实踩奶.png",
+      "last_image": "首尾帧/F05_P04尾_P05首_印章待盖.png"
     },
     {
       "id": "P05",
@@ -193,7 +201,9 @@
       "duration": 12,
       "fps": 30,
       "start_frame": 1260,
-      "end_frame_exclusive": 1620
+      "end_frame_exclusive": 1620,
+      "first_image": "首尾帧/F05_P04尾_P05首_印章待盖.png",
+      "last_image": "首尾帧/F06_P05尾_P06首_扁脸贴镜.png"
     },
     {
       "id": "P06",
@@ -247,7 +257,9 @@
       "duration": 10,
       "fps": 30,
       "start_frame": 1620,
-      "end_frame_exclusive": 1920
+      "end_frame_exclusive": 1920,
+      "first_image": "首尾帧/F06_P05尾_P06首_扁脸贴镜.png",
+      "last_image": "首尾帧/F07_P06尾_卡通告别.png"
     }
   ],
   "total_frames": 1920,
